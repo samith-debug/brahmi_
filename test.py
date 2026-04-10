@@ -18,7 +18,7 @@ data = datagen.flow_from_directory(
 )
 
 class_labels = list(data.class_indices.keys())
-print("Class order:", class_labels)
+
 
 # read test image
 img = cv2.imread("text.png")
